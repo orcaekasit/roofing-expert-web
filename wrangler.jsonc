@@ -1,0 +1,8 @@
+{
+  // Cloudflare Workers Static Assets configuration — Roofing Expert and Solution
+  "name": "roofing-expert-web",
+  "compatibility_date": "2026-12-22",
+  "assets": {
+    "directory": "."
+  }
+}

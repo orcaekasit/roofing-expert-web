@@ -1,0 +1,8 @@
+# Exclude non-public repository files from Cloudflare Static Assets uploads
+.git
+.gitignore
+.assetsignore
+AGENTS.md
+roofing-expert-and-solution-agent-rules.md
+roofing-expert-web
+wrangler.jsonc
